@@ -1,16 +1,33 @@
-# GitPick V1
+# GitPick
 
-A mobile-first, static APK finder. Open `index.html` directly or serve this folder with any static HTTP server. No dependencies or build step are required.
+[Live demo](https://spamzzsteven-lang.github.io/Gitpick/)
+
+GitPick helps Android users find a suitable APK in a public GitHub repository's releases.
+
+## What it does
+
+Enter a repository URL or `owner/repo`, or search by an app name to browse the top five matching GitHub repositories. GitPick checks release assets, ranks APK filenames using Android architecture and build hints, and highlights its recommended pick. It also shows project details and lets you save repositories in your browser.
+
+## How to use
+
+1. Open the [live demo](https://spamzzsteven-lang.github.io/Gitpick/).
+2. Enter an app name, a GitHub repository URL, or `owner/repo` and tap **Search**.
+3. For an app name, tap **Select** on the repository you want.
+4. Review the APK filename, recommendation, size, release date, and project information before downloading.
+5. Use **Save repository** to keep a shortcut on this device.
 
 ## Features
 
-- Looks up public GitHub repository details and release data using GitHub's REST API.
-- Finds APK assets, shows size and download count, and ranks common Android ABIs.
-- Checks older releases when the latest release has no APK.
-- Shows simple project signals and saves repo names in browser localStorage.
+- Search GitHub repositories by app name and select from the top five results.
+- Inspect repository details, archive state, stars, update date, and latest release notes.
+- Rank APKs using ABI and build filename clues, with fallback checks of older releases.
+- Download, copy, or share the recommended APK link.
+- Save and reload repositories using browser localStorage.
 
-GitHub's unauthenticated API has rate limits. GitPick cannot establish whether a downloaded APK is safe; review the project and artifact yourself. Release metadata can be absent or unconventional, so ABI recommendations use filename hints.
+## Technology
 
-## Preview
+Plain HTML, CSS, and JavaScript using the public GitHub REST API. No frameworks, build tools, backend, or login are required. Serve the folder as static files or publish it with GitHub Pages.
 
-From this directory run `python -m http.server 8000`, then open `http://127.0.0.1:8000`.
+## Disclaimer
+
+APKs are linked directly from GitHub releases. GitPick does not verify or guarantee the safety of any APK. Review the repository and release before installing. Filename-based recommendations are only hints.
