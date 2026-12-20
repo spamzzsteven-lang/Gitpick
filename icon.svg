@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#090d0a"/>
+  <path d="M256 104v188m0 0 76-76m-76 76-76-76M128 316v58c0 18 14 32 32 32h192c18 0 32-14 32-32v-58" fill="none" stroke="#48e887" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="256" y="480" text-anchor="middle" font-family="system-ui,sans-serif" font-size="104" font-weight="800" fill="#48e887">G</text>
+</svg>

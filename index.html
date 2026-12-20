@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#090d0a"><title>GitPick — find your APK</title>
+  <meta name="theme-color" content="#090d0a"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.svg"><title>GitPick — find your APK</title>
   <link rel="stylesheet" href="styles.css?v=1">
   <script defer src="app.js?v=1"></script>
 </head>
 <body>
-<header class="top"><a class="brand" href="#"><span class="mark">G</span> GitPick</a><span class="top-note">APK finder for Android</span></header>
+<header class="top"><a class="brand" href="#"><span class="mark">G</span> GitPick</a><span class="top-note">APK finder for Android</span><button id="install-button" class="secondary install-button" type="button" hidden>Install app</button></header>
 <main>
 <section class="hero"><div class="eyebrow">A better way to pick your APK</div><h1>Find the right build.<br><em>Skip the guesswork.</em></h1><p>Paste a GitHub repository and GitPick will check its latest release for the right Android download.</p>
 <form id="search-form"><label class="sr-only" for="repo-input">GitHub repository URL or owner/repo</label><div class="search-row"><span class="github-icon">⌘</span><input id="repo-input" placeholder="github.com/owner/repo or owner/repo" autocomplete="url"><button id="search-button" type="submit">Search <span>→</span></button></div></form>

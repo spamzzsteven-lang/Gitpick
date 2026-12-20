@@ -23,6 +23,7 @@ Enter a repository URL or `owner/repo`, or search by an app name to browse the t
 - Rank APKs using ABI and build filename clues, with fallback checks of older releases.
 - Download, copy, or share the recommended APK link.
 - Save and reload repositories using browser localStorage.
+- Install GitPick as a Progressive Web App (PWA) on supported browsers.
 
 ## Technology
 
